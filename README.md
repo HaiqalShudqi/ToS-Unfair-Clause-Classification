@@ -11,7 +11,8 @@ The repository is organized so that another researcher can clone/download it, ad
 ## Repository contents
 
 ```text
-ToS100-Research-Repository/
+ToS-Unfair-Clause-Classification/
+│
 ├── README.md
 ├── requirements.txt
 ├── environment.yml
@@ -23,23 +24,57 @@ ToS100-Research-Repository/
 ├── data/
 │   └── tos100_dataset.csv
 │
+├── docs/
+│   ├── DATA_AND_REPRODUCTION.md
+│   ├── DATA_DICTIONARY.md
+│   ├── EXPERIMENT_DESIGN.md
+│   └── FILE_MANIFEST.csv
+│
 ├── notebooks/
 │   └── ToS100_Unified_Research_Pipeline.ipynb
 │
-├── results/
-│   ├── README.md
-│   ├── transformer/
-│   │   ├── data_split.csv
-│   │   ├── experiment_results.csv
-│   │   ├── test_predictions.csv
-│   │   └── training_logs.csv
-│   └── metadata/
-│       └── experiment_config.json
-│
-└── docs/
-    ├── DATA_AND_REPRODUCTION.md
-    ├── DATA_DICTIONARY.md
-    └── EXPERIMENT_DESIGN.md
+└── results/
+    │
+    ├── README.md
+    │
+    ├── baseline/
+    │   ├── tfidf_svm_bootstrap_ci.csv
+    │   ├── tfidf_svm_test_metrics.csv
+    │   ├── tfidf_svm_test_predictions.csv
+    │   └── tfidf_svm_validation_tuning.csv
+    │
+    ├── category_analysis/
+    │   ├── category_distribution.csv
+    │   └── category_level_results.csv
+    │
+    ├── data_audit/
+    │   ├── class_distribution.csv
+    │   └── dataset_audit.csv
+    │
+    ├── metadata/
+    │   ├── experiment_config.json
+    │   ├── export_manifest.csv
+    │   └── repository_summary.json
+    │
+    ├── sensitivity_analysis/
+    │   ├── f1_sensitivity_10000.csv
+    │   └── interaction_sensitivity_10000.csv
+    │
+    ├── statistical_analysis/
+    │   ├── bootstrap_results_revised.csv
+    │   ├── interaction_results_corrected_10000.csv
+    │   └── mcnemar_results_revised.csv
+    │
+    ├── tables/
+    │   └── ieee_results_table_revised.csv
+    │
+    └── transformer/
+        ├── classification_reports.csv
+        ├── data_split.csv
+        ├── data_split_summary.csv
+        ├── experiment_results.csv
+        ├── test_predictions.csv
+        └── training_logs.csv
 ```
 
 ### What's included?

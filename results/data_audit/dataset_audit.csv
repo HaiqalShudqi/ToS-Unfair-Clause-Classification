@@ -1,0 +1,26 @@
+metric,value,note
+rows,20417,
+columns,20,
+unique_agreements,100,
+missing_cells_all_columns,100373,
+missing_document_ID,0,
+missing_document,0,
+missing_text,0,
+missing_label,0,
+empty_sentences,0,
+invalid_labels,0,
+duplicate_text_rows,961,Rows whose text occurs more than once; retained.
+duplicate_distinct_texts,459,Distinct duplicated sentence strings.
+duplicate_texts_across_agreements,274,Distinct texts appearing in >1 document_ID.
+rows_in_cross_agreement_duplicates,581,Rows belonging to cross-agreement duplicate texts.
+conflicting_label_distinct_texts,10,Same text associated with different labels.
+rows_with_conflicting_text,21,Rows belonging to conflicting-label texts.
+category_A_count,106,
+category_CH_count,344,
+category_CR_count,216,
+category_J_count,136,
+category_LAW_count,148,
+category_LTD_count,626,
+category_PINC_count,102,
+category_TER_count,420,
+category_USE_count,296,

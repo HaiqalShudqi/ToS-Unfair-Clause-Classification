@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated research project and the upstream dataset."
+title: "ToS 100 — Unfair Clause Classification Research Pipeline"
+version: 1.0.0
+date-released: 2026-12-06
+type: software
+authors:
+  - name: "Repository authors — please replace with the final author names"
+repository-code: "https://github.com/<YOUR-USERNAME>/<YOUR-REPOSITORY>"

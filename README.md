@@ -140,8 +140,8 @@ This option retrains all nine configurations for three seeds. It can take a long
 Clone the repository:
 
 ```bash
-git clone https://github.com/<YOUR-USERNAME>/<YOUR-REPOSITORY>.git
-cd <YOUR-REPOSITORY>
+git clone https://github.com/HaiqalShudqi/ToS-Unfair-Clause-Classification.git
+cd ToS-Unfair-Clause-Classification
 ```
 
 Install dependencies:

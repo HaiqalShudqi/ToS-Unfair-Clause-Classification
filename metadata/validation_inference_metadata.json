@@ -1,0 +1,20 @@
+{
+  "purpose": "Validation inference for document-level E3, E6, E9",
+  "max_length": 512,
+  "threshold_selection": "Maximize validation Unfair-class F1; ties choose threshold closest to 0.5",
+  "test_set_used": false,
+  "validation_rows": 3004,
+  "validation_agreements": 15,
+  "validation_unfair": 324,
+  "checkpoint_paths": {
+    "E3_seed42": "/kaggle/input/notebooks/haiqalshudqi/tos100-resume-e8-e9-final-pipeline/tos100_experiment/checkpoints/E3_seed42",
+    "E3_seed43": "/kaggle/input/notebooks/haiqalshudqi/tos100-resume-e8-e9-final-pipeline/tos100_experiment/checkpoints/E3_seed43",
+    "E3_seed44": "/kaggle/input/notebooks/haiqalshudqi/tos100-resume-e8-e9-final-pipeline/tos100_experiment/checkpoints/E3_seed44",
+    "E6_seed42": "/kaggle/input/notebooks/haiqalshudqi/tos100-resume-e8-e9-final-pipeline/tos100_experiment/checkpoints/E6_seed42",
+    "E6_seed43": "/kaggle/input/notebooks/haiqalshudqi/tos100-resume-e8-e9-final-pipeline/tos100_experiment/checkpoints/E6_seed43",
+    "E6_seed44": "/kaggle/input/notebooks/haiqalshudqi/tos100-resume-e8-e9-final-pipeline/tos100_experiment/checkpoints/E6_seed44",
+    "E9_seed42": "/kaggle/input/notebooks/haiqalshudqi/tos100-resume-e8-e9-final-pipeline/tos100_experiment/checkpoints/E9_seed42",
+    "E9_seed43": "/kaggle/input/notebooks/haiqalshudqi/tos100-resume-e8-e9-final-pipeline/tos100_experiment/checkpoints/E9_seed43",
+    "E9_seed44": "/kaggle/input/notebooks/haiqalshudqi/tos100-resume-e8-e9-final-pipeline/tos100_experiment/checkpoints/E9_seed44"
+  }
+}

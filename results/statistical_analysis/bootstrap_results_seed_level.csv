@@ -1,0 +1,19 @@
+analysis,comparison,point_estimate_mean_seed_f1,bootstrap_mean,ci_2_5,ci_97_5,bootstrap_p,n_bootstrap,n_documents,resampling_unit,seed_handling,p_holm
+experiment_f1,E1,0.726565260405625,0.7290953622419587,0.6832932971167887,0.7800706589342308,,10000,15,document_ID,F1 calculated separately per seed; then averaged,
+experiment_f1,E2,0.6944777571547651,0.6972162460212595,0.6494621959348688,0.749817466953038,,10000,15,document_ID,F1 calculated separately per seed; then averaged,
+experiment_f1,E3,0.4514157528034424,0.4514168611572258,0.42442102728385234,0.4795136991177702,,10000,15,document_ID,F1 calculated separately per seed; then averaged,
+experiment_f1,E4,0.721597847001954,0.7236407273737179,0.6719510130463915,0.7759635726476641,,10000,15,document_ID,F1 calculated separately per seed; then averaged,
+experiment_f1,E5,0.7106204101906735,0.7130749200154584,0.668438298252661,0.7640413397926232,,10000,15,document_ID,F1 calculated separately per seed; then averaged,
+experiment_f1,E6,0.44080749545225095,0.4417048336025871,0.40748170792840127,0.47781379157707543,,10000,15,document_ID,F1 calculated separately per seed; then averaged,
+experiment_f1,E7,0.7367341436337457,0.7386286164468531,0.6963029083883581,0.7852548345620721,,10000,15,document_ID,F1 calculated separately per seed; then averaged,
+experiment_f1,E8,0.712762924316143,0.7155222428821822,0.668098462285851,0.7720116116989775,,10000,15,document_ID,F1 calculated separately per seed; then averaged,
+experiment_f1,E9,0.4545184621018797,0.4546733079906224,0.42850801219381124,0.4839385626090898,,10000,15,document_ID,F1 calculated separately per seed; then averaged,
+between_model_f1,LegalBERT - ModernBERT | sentence_only,0.004967413403671017,,-0.0143946344365527,0.028178397546229982,0.6517348265173483,10000,15,document_ID,paired same-seed contrasts; average across seeds,1.0
+between_model_f1,LegalBERT - CaseLawModernBERT | sentence_only,-0.010168883228120706,,-0.033357221151620105,0.015091225847953292,0.40235976402359763,10000,15,document_ID,paired same-seed contrasts; average across seeds,1.0
+between_model_f1,ModernBERT - CaseLawModernBERT | sentence_only,-0.015136296631791724,,-0.03826620545587617,0.006642817122585686,0.19958004199580043,10000,15,document_ID,paired same-seed contrasts; average across seeds,1.0
+between_model_f1,LegalBERT - ModernBERT | neighbouring,-0.01614265303590834,,-0.03100768452999683,-0.00013109700323629315,0.041695830416958304,10000,15,document_ID,paired same-seed contrasts; average across seeds,0.3752624737526247
+between_model_f1,LegalBERT - CaseLawModernBERT | neighbouring,-0.018285167161377847,,-0.044336963675340096,0.0075699469606130155,0.16868313168683133,10000,15,document_ID,paired same-seed contrasts; average across seeds,1.0
+between_model_f1,ModernBERT - CaseLawModernBERT | neighbouring,-0.002142514125469508,,-0.026067710685484902,0.02068473121382464,0.8607139286071392,10000,15,document_ID,paired same-seed contrasts; average across seeds,1.0
+between_model_f1,LegalBERT - ModernBERT | document_level,0.010608257351191475,,-0.019950477295172138,0.041650358966085786,0.5285471452854714,10000,15,document_ID,paired same-seed contrasts; average across seeds,1.0
+between_model_f1,LegalBERT - CaseLawModernBERT | document_level,-0.003102709298437256,,-0.019427960681636117,0.014966645773140304,0.746025397460254,10000,15,document_ID,paired same-seed contrasts; average across seeds,1.0
+between_model_f1,ModernBERT - CaseLawModernBERT | document_level,-0.01371096664962873,,-0.02935028545271237,0.004401848379944655,0.11678832116788321,10000,15,document_ID,paired same-seed contrasts; average across seeds,0.9343065693430657

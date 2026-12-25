@@ -1,0 +1,2 @@
+accuracy,precision_unfair,recall_unfair,f1_unfair,pr_auc_average_precision,test_sentences,test_agreements,vocabulary_size
+0.9299509001636661,0.6530054644808743,0.7331288343558282,0.6907514450867052,0.760122244871826,3055,15,47694

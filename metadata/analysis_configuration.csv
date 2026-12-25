@@ -1,0 +1,2 @@
+prediction_file,experiment_results_file,experiments,seeds,test_sentences,test_documents,bootstrap_iterations,bootstrap_seed,threshold,bootstrap_unit,main_inference,mcnemar
+/kaggle/input/datasets/haiqalshudqi/transformer-final-output/test_predictions.csv,/kaggle/input/datasets/haiqalshudqi/transformer-final-output/experiment_results.csv,E1-E9,"42,43,44",3055,15,10000,2026,0.5,document_ID,seed-specific F1; average across seeds; paired document-cluster bootstrap,supplementary ensemble analysis; sentence-level independence limitation

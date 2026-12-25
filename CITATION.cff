@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it and the ToS 100 dataset authors."
+title: "Evaluating Context Granularity in Transformer-Based Models for Unfair Clause Classification in Terms of Service"
+type: software
+authors:
+  - name: "HaiqalShudqi"  # replace with the final author names
+repository-code: "https://github.com/HaiqalShudqi/ToS-Unfair-Clause-Classification"

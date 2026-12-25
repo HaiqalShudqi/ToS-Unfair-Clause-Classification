@@ -1,0 +1,4 @@
+context,TN,FP,FN,TP
+sentence_only,2603,126,93,233
+neighbouring,2367,362,84,242
+document_level,2099,630,114,212

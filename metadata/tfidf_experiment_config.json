@@ -1,0 +1,30 @@
+{
+  "max_context_tokens": 512,
+  "token_counting": "Whitespace-delimited tokens",
+  "tfidf": {
+    "lowercase": false,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.95,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "max_features": 100000
+  },
+  "classifier": {
+    "class": "LinearSVC",
+    "class_weight": "balanced",
+    "max_iter": 10000,
+    "random_state": 42,
+    "C_candidates": [
+      0.1,
+      1.0,
+      10.0
+    ]
+  },
+  "fit_policy": "Vectorizer and classifier fit on training only; validation selects C; no train+validation refit.",
+  "decision_rule": "LinearSVC decision_function >= 0; decision scores used for average precision.",
+  "warning": "Whitespace token budget is not identical to model-specific subword tokenization used by Transformer checkpoints."
+}

@@ -1,0 +1,31 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Runtime outputs and large model artifacts
+outputs/
+tos100_experiment/
+checkpoints/
+cache/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.joblib
+*.pkl
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dataset text (not redistributed)
+data/data_split.csv
+data/tos100_dataset.csv
+dataset.csv
+*.zip

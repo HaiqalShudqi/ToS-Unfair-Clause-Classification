@@ -1,0 +1,10 @@
+model,configuration_A,configuration_B,n_paired_sentences,n_documents,A_correct_B_wrong,A_wrong_B_correct,mcnemar_exact_p,analysis_note,mcnemar_p_holm_within_model
+LegalBERT,E1,E2,3055,15,69,58,0.3749570506813299,Ensemble of 3 seeds; sentence-level McNemar; document clustering not modelled,0.3749570506813299
+LegalBERT,E1,E3,3055,15,433,95,1.5363323428562544e-52,Ensemble of 3 seeds; sentence-level McNemar; document clustering not modelled,3.0726646857125088e-52
+LegalBERT,E2,E3,3055,15,406,79,4.9624011050589557e-54,Ensemble of 3 seeds; sentence-level McNemar; document clustering not modelled,1.4887203315176866e-53
+ModernBERT,E4,E5,3055,15,59,53,0.6367997716142331,Ensemble of 3 seeds; sentence-level McNemar; document clustering not modelled,0.6367997716142331
+ModernBERT,E4,E6,3055,15,487,75,6.081701748076155e-75,Ensemble of 3 seeds; sentence-level McNemar; document clustering not modelled,1.216340349615231e-74
+ModernBERT,E5,E6,3055,15,472,66,1.2627152362779e-76,Ensemble of 3 seeds; sentence-level McNemar; document clustering not modelled,3.7881457088337e-76
+CaseLawModernBERT,E7,E8,3055,15,59,42,0.11091834966064003,Ensemble of 3 seeds; sentence-level McNemar; document clustering not modelled,0.11091834966064003
+CaseLawModernBERT,E7,E9,3055,15,427,75,7.876410539893908e-61,Ensemble of 3 seeds; sentence-level McNemar; document clustering not modelled,2.3629231619681724e-60
+CaseLawModernBERT,E8,E9,3055,15,398,63,1.539321812833365e-60,Ensemble of 3 seeds; sentence-level McNemar; document clustering not modelled,3.07864362566673e-60

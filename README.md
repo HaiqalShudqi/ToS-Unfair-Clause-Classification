@@ -158,4 +158,4 @@ Use [CITATION.cff](CITATION.cff) for this repository and cite the dataset author
 
 ## Authors
 Muhammad Haiqal Shudqi, Muhammad Farhan, Laksita Rachim Sheika Hafiza, Selvia Adzania, Shafadel Lestariyan Lainy
-Institut Teknologi Sepuluh Nopember, Surabaya
+Department of Statistics, Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia

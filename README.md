@@ -155,3 +155,7 @@ Original code and documentation: [MIT](LICENSE). The dataset and pretrained mode
 ## Citation
 
 Use [CITATION.cff](CITATION.cff) for this repository and cite the dataset authors (Lippi et al., 2019; Ruggeri et al., 2022).
+
+## Authors
+Muhammad Haiqal Shudqi, Muhammad Farhan, Laksita Rachim Sheika Hafiza, Selvia Adzania, Shafadel Lestariyan Lainy
+Institut Teknologi Sepuluh Nopember, Surabaya
